@@ -25,3 +25,24 @@ for (let i = 1; i <= 5; i++) {
 
     console.log(row)
 }
+
+// -----------------------------------------------------------
+// 1
+// 01
+// 010
+// 1010
+// 10101
+
+let toggle = 1;
+for (let i = 1; i <= 5; i++) {
+    let rows = '';
+    for (let j = 1; j <= i; j++) {
+        rows += toggle;
+        if (toggle === 1) {
+            toggle = 0;
+        } else {
+            toggle = 1;
+        }
+    }
+    console.log(rows);
+}
