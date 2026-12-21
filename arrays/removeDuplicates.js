@@ -9,7 +9,7 @@ const removeDuplicate = (arr) => {
   for (let k = i + 1; k < arr.length; k++) {
     arr[k] = '_'
   }
-  return arr;
+  return i + 1;
 }
 
 const result = removeDuplicate([1,1,1,2,2,3,4]);
