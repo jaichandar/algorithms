@@ -14,7 +14,6 @@ const smallest = async (arr, i = 0, small = Infinity) => {
     if (value < small) {
         small = value;
     }
-v
     return await smallest(arr, ++i, small);
 }
 
