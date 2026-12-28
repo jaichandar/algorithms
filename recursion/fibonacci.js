@@ -8,7 +8,7 @@ const fib = (n, i = 2, series = [0,1]) => {
 
     const value = series[i - 1] + series[i - 2];
     series.push(value);
-    return fib(n, ++i, series);
+    return fib(n, ++i, series); 
 }
 
 const result = fib(5);
